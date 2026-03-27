@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MantusBrazil | Seleções Nacionais Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-oswald { font-family: 'Oswald', sans-serif; }
+        .bg-premium { background-color: #0a0a0a; }
+        .text-gold { color: #D4AF37; }
+        .border-gold { border-color: #D4AF37; }
+        .btn-wa { background-color: #25D366; transition: all 0.3s ease; }
+        .btn-wa:hover { background-color: #128C7E; transform: translateY(-3px); }
+        .product-card:hover { border-color: #D4AF37; }
+        .badge-limited { animation: blink 1.5s infinite; }
+        @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+    </style>
+</head>
+<body class="bg-[#fcfcfc] text-gray-900">
+
+    <!-- BARRA DE TOPO (AVISOS) -->
+    <div class="bg-black text-white py-2 overflow-hidden whitespace-nowrap">
+        <div class="inline-block animate-marquee uppercase text-[10px] tracking-[3px] font-bold">
+            ⚡ FRETE GRÁTIS PARA TODO O BRASIL EM PEDIDOS ACIMA DE R$ 299 • QUALIDADE TAILANDESA 1:1 • ATENDIMENTO VIP VIA WHATSAPP ⚡
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="bg-white border-b border-gray-100 py-6 px-6 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-black font-oswald tracking-tighter italic">
+                MANTUS<span class="text-red-600">BRAZIL</span>
+            </h1>
+            <nav class="hidden md:flex space-x-8 font-bold uppercase text-xs tracking-widest">
+                <a href="#" class="hover:text-red-600 transition">Brasil</a>
+                <a href="#" class="hover:text-red-600 transition">Europa</a>
+                <a href="#" class="hover:text-red-600 transition">América Latina</a>
+                <a href="#" class="text-gold">Edições Limitadas</a>
+            </nav>
+            <div class="flex items-center space-x-6">
+                <div class="relative cursor-pointer">
+                    <i class="fa-solid fa-cart-shopping text-xl"></i>
+                    <span class="absolute -top-2 -right-2 bg-red-600 text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SELEÇÕES -->
+    <section class="relative h-[60vh] md:h-[80vh] flex items-center bg-black overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?q=80&w=2000&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Estádio">
+        <div class="container mx-auto relative z-10 px-6">
+            <p class="text-gold font-bold uppercase tracking-[5px] mb-4">The World Cup Spirit</p>
+            <h2 class="text-5xl md:text-8xl font-black text-white font-oswald uppercase leading-none mb-6">
+                VISTA O <br><span class="text-red-600">MANTO</span> DA <br>SUA NAÇÃO
+            </h2>
+            <p class="text-gray-300 text-lg mb-8 max-w-lg font-light">
+                As camisas mais icônicas de todas as seleções. Tecido tecnológico, escudos bordados e personalização oficial.
+            </p>
+            <a href="#catalogo" class="bg-white text-black px-12 py-5 font-black uppercase tracking-widest hover:bg-gold hover:text-white transition-all inline-block">Ver Seleções</a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE PRODUTOS (SELEÇÕES) -->
+    <main id="catalogo" class="container mx-auto py-20 px-4">
+        <div class="mb-16 text-center">
+            <span class="text-red-600 font-bold uppercase tracking-widest text-sm">Temporada 2024/25</span>
+            <h3 class="text-4xl font-black font-oswald uppercase mt-2 italic">Seleções em Destaque</h3>
+            <p class="text-gray-500 mt-4 badge-limited font-bold">🔥 Alta demanda: 42 pedidos realizados nas últimas 2 horas!</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            
+            <!-- BRASIL HOME -->
+            <div class="product-card group bg-white border border-transparent transition-all p-2">
+                <div class="relative overflow-hidden bg-gray-100 mb-6 aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1620054772183-e18e38450148?q=80&w=800&auto=format&fit=crop" alt="Brasil Home" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute top-4 left-4 bg-yellow-400 text-blue-900 font-black px-3 py-1 text-[10px] uppercase italic shadow-lg">Mais Vendida</div>
+                </div>
+                <h4 class="font-bold text-xl uppercase font-oswald italic">Camisa Brasil 24/25 - Titular</h4>
+                <div class="flex items-center space-x-3 my-3">
+                    <span class="text-2xl font-black text-black">R$ 169,90</span>
+                    <span class="text-gray-400 line-through text-sm italic font-light">R$ 299,00</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Qualidade Tailandesa 1:1 | Tecido Dri-FIT</p>
+                
+                <div class="mb-6 size-selector" data-product="Brasil Titular 24/25">
+                    <p class="text-[10px] font-bold uppercase mb-3">Tamanho:</p>
+                    <div class="flex space-x-2">
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">P</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">M</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">G</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">GG</button>
+                    </div>
+                </div>
+                <button onclick="buyWhatsApp('Brasil Titular 24/25', this)" class="btn-wa w-full text-white font-bold py-5 flex items-center justify-center space-x-3 rounded-none shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span class="uppercase tracking-widest text-sm">Quero o Manto</span>
+                </button>
+            </div>
+
+            <!-- ARGENTINA -->
+            <div class="product-card group bg-white border border-transparent transition-all p-2">
+                <div class="relative overflow-hidden bg-gray-100 mb-6 aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1620054771746-818167664673?q=80&w=800&auto=format&fit=crop" alt="Argentina" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute top-4 left-4 bg-sky-400 text-white font-black px-3 py-1 text-[10px] uppercase shadow-lg italic">Campeã do Mundo</div>
+                </div>
+                <h4 class="font-bold text-xl uppercase font-oswald italic">Camisa Argentina 24/25 - Home</h4>
+                <div class="flex items-center space-x-3 my-3">
+                    <span class="text-2xl font-black text-black">R$ 169,90</span>
+                    <span class="text-gray-400 line-through text-sm">R$ 299,00</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Patch Campeão do Mundo Incluso</p>
+                <div class="mb-6 size-selector" data-product="Argentina Home 24/25">
+                    <p class="text-[10px] font-bold uppercase mb-3">Tamanho:</p>
+                    <div class="flex space-x-2">
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">P</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">M</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">G</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">GG</button>
+                    </div>
+                </div>
+                <button onclick="buyWhatsApp('Argentina Home 24/25', this)" class="btn-wa w-full text-white font-bold py-5 flex items-center justify-center space-x-3 rounded-none shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span class="uppercase tracking-widest text-sm">Quero o Manto</span>
+                </button>
+            </div>
+
+            <!-- JAPÃO SPECIAL -->
+            <div class="product-card group bg-white border border-transparent transition-all p-2">
+                <div class="relative overflow-hidden bg-gray-100 mb-6 aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?q=80&w=800&auto=format&fit=crop" alt="Japão" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute top-4 left-4 bg-black text-white font-black px-3 py-1 text-[10px] uppercase shadow-lg italic">Edição Especial</div>
+                </div>
+                <h4 class="font-bold text-xl uppercase font-oswald italic">Camisa Japão 24/25 - Sakura</h4>
+                <div class="flex items-center space-x-3 my-3">
+                    <span class="text-2xl font-black text-black">R$ 189,90</span>
+                    <span class="text-gray-400 line-through text-sm">R$ 349,00</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Design exclusivo Concept Edition</p>
+                <div class="mb-6 size-selector" data-product="Japão Special 24/25">
+                    <p class="text-[10px] font-bold uppercase mb-3">Tamanho:</p>
+                    <div class="flex space-x-2">
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">P</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">M</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">G</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">GG</button>
+                    </div>
+                </div>
+                <button onclick="buyWhatsApp('Japão Special 24/25', this)" class="btn-wa w-full text-white font-bold py-5 flex items-center justify-center space-x-3 rounded-none shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span class="uppercase tracking-widest text-sm">Quero o Manto</span>
+                </button>
+            </div>
+
+            <!-- PORTUGAL -->
+            <div class="product-card group bg-white border border-transparent transition-all p-2">
+                <div class="relative overflow-hidden bg-gray-100 mb-6 aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=800&auto=format&fit=crop" alt="Portugal" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute top-4 left-4 bg-red-800 text-white font-black px-3 py-1 text-[10px] uppercase shadow-lg italic">CR7 Edition</div>
+                </div>
+                <h4 class="font-bold text-xl uppercase font-oswald italic">Camisa Portugal 24/25 - Away</h4>
+                <div class="flex items-center space-x-3 my-3">
+                    <span class="text-2xl font-black text-black">R$ 169,90</span>
+                    <span class="text-gray-400 line-through text-sm">R$ 299,00</span>
+                </div>
+                <p class="text-xs text-gray-400 mb-4">Personalização Oficial disponível</p>
+                <div class="mb-6 size-selector" data-product="Portugal Away 24/25">
+                    <p class="text-[10px] font-bold uppercase mb-3">Tamanho:</p>
+                    <div class="flex space-x-2">
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">P</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">M</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">G</button>
+                        <button onclick="selectSize(this)" class="w-10 h-10 border border-gray-200 text-xs font-bold hover:border-black transition">GG</button>
+                    </div>
+                </div>
+                <button onclick="buyWhatsApp('Portugal Away 24/25', this)" class="btn-wa w-full text-white font-bold py-5 flex items-center justify-center space-x-3 rounded-none shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span class="uppercase tracking-widest text-sm">Quero o Manto</span>
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- PROVA SOCIAL & CONFIANÇA -->
+    <section class="bg-premium text-white py-20 px-6">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+            <div class="flex flex-col items-center">
+                <i class="fa-solid fa-gem text-gold text-4xl mb-4"></i>
+                <h5 class="font-black uppercase italic mb-2">Qualidade Elite</h5>
+                <p class="text-gray-400 text-sm">Tecido premium idêntico aos modelos de jogo.</p>
+        
